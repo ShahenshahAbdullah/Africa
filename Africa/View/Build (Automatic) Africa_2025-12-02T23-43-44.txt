@@ -1,0 +1,16 @@
+
+Showing Recent Issues
+
+Build target Stickers of project Africa with configuration Debug
+
+ProcessInfoPlistFile /Users/murad/Library/Developer/Xcode/DerivedData/Africa-duwpihlygvnvwygestoykugnvsxp/Build/Products/Debug-iphonesimulator/Stickers.appex/Info.plist /Users/murad/X-code\ project/SWIFTUI-APP-AFRICA-UPDATED/Students/Africa/Stickers/Info.plist (in target 'Stickers' from project 'Africa')
+    cd /Users/murad/X-code\ project/SWIFTUI-APP-AFRICA-UPDATED/Students/Africa
+    builtin-infoPlistUtility /Users/murad/X-code\ project/SWIFTUI-APP-AFRICA-UPDATED/Students/Africa/Stickers/Info.plist -producttype com.apple.product-type.app-extension.messages-sticker-pack -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/murad/Library/Developer/Xcode/DerivedData/Africa-duwpihlygvnvwygestoykugnvsxp/Build/Intermediates.noindex/Africa.build/Debug-iphonesimulator/Stickers.build/ProductTypeInfoPlistAdditions.plist -o /Users/murad/Library/Developer/Xcode/DerivedData/Africa-duwpihlygvnvwygestoykugnvsxp/Build/Products/Debug-iphonesimulator/Stickers.appex/Info.plist
+
+error: Build input file cannot be found: '/Users/murad/X-code project/SWIFTUI-APP-AFRICA-UPDATED/Students/Africa/Stickers/Info.plist'. Did you forget to declare this file as an output of a script phase or custom build rule which produces it? (in target 'Stickers' from project 'Africa')
+
+Build input file cannot be found: '/Users/murad/X-code project/SWIFTUI-APP-AFRICA-UPDATED/Students/Africa/Stickers/Info.plist'. Did you forget to declare this file as an output of a script phase or custom build rule which produces it?
+
+
+
+Build failed    12/2/25, 11:43 PM    0.3 seconds
